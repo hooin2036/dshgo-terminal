@@ -1,6 +1,6 @@
 # dshgo-terminal
 
-在 Android 版 DSH Go 对话中打开原生终端，下载并使用 Alpine、Debian 或 Ubuntu Base。支持切换下载源、查看进度和 SHA-256 校验。
+在DSH Go中打开原生终端，下载并使用 Alpine、Debian 或 Ubuntu Base。支持切换下载源、查看进度和 SHA-256 校验。
 
 ## 安装
 
