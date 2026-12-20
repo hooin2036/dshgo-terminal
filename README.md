@@ -21,4 +21,4 @@ mkdir -p "$(dirname "$P")" && mkdir "$P" &&
 
 插件使用 `chroot` 运行 Linux 根文件系统，不是 Docker 或安全沙箱。移除系统会永久删除其中的文件，请先备份。
 
-镜像目录改编自 [jieapi/AiCode](https://github.com/jieapi/aicode) · [GPL-3.0](LICENSE)
+参考自 [jieapi/AiCode](https://github.com/jieapi/aicode) · [GPL-3.0](LICENSE)
