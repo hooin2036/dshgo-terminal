@@ -1,0 +1,15 @@
+node_modules/
+coverage/
+.env
+.env.*
+*.log
+*.tmp
+*.zip
+*.tar
+*.tar.gz
+*.tar.xz
+containers/
+downloads/
+.pull-*/
+.remove-*/
+.DS_Store

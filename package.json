@@ -1,0 +1,97 @@
+{
+  "name": "dshgo-terminal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DSH Go 原生终端快捷入口和 Linux 根文件系统镜像管理器，支持 Alpine、Debian 和 Ubuntu Base。",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": "dshgo-terminal",
+    "icon": "terminal",
+    "contributes": {
+      "panels": [
+        {
+          "id": "terminal",
+          "title": {
+            "zh": "容器终端",
+            "en": "Container Shell"
+          },
+          "icon": "terminal",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel",
+            "plugin"
+          ]
+        },
+        {
+          "id": "images",
+          "title": {
+            "zh": "容器与镜像",
+            "en": "Containers"
+          },
+          "icon": "server",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel",
+            "plugin"
+          ]
+        }
+      ],
+      "composer.actions": [
+        {
+          "id": "shell-now",
+          "label": "终端",
+          "icon": "terminal",
+          "effect": {
+            "type": "open",
+            "page": "terminal"
+          }
+        },
+        {
+          "id": "images-now",
+          "label": "镜像",
+          "icon": "server",
+          "effect": {
+            "type": "open",
+            "page": "panel:images"
+          }
+        }
+      ],
+      "composer.tools": [
+        {
+          "id": "open-terminal",
+          "label": {
+            "zh": "容器终端",
+            "en": "Shell"
+          },
+          "icon": "terminal",
+          "panel": "terminal"
+        },
+        {
+          "id": "open-images",
+          "label": {
+            "zh": "镜像",
+            "en": "Images"
+          },
+          "icon": "server",
+          "panel": "images"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  }
+}
